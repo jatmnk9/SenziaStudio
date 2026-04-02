@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 20 23% 94%; /* Isabelline #F2EEEC */
+    --foreground: 20 14% 40%; /* Pastel Brown #7B6354 */
+
+    --card: 25 18% 83%; /* Bone #DFD5CA */
+    --card-foreground: 20 14% 40%;
+
+    --popover: 20 23% 94%;
+    --popover-foreground: 20 14% 40%;
+
+    --primary: 20 14% 40%; /* Pastel Brown #7B6354 */
+    --primary-foreground: 20 23% 94%;
+
+    --secondary: 30 30% 70%; /* Khaki #CDB199 */
+    --secondary-foreground: 20 14% 40%;
+
+    --muted: 25 18% 83%; /* Bone */
+    --muted-foreground: 20 10% 55%;
+
+    --accent: 30 30% 70%; /* Khaki */
+    --accent-foreground: 20 14% 40%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 25 18% 80%;
+    --input: 25 18% 80%;
+    --ring: 20 14% 40%;
+
+    --radius: 0.25rem;
+
+    --sidebar-background: 25 18% 83%;
+    --sidebar-foreground: 20 14% 40%;
+    --sidebar-primary: 20 14% 40%;
+    --sidebar-primary-foreground: 20 23% 94%;
+    --sidebar-accent: 30 30% 70%;
+    --sidebar-accent-foreground: 20 14% 40%;
+    --sidebar-border: 25 18% 78%;
+    --sidebar-ring: 20 14% 40%;
+  }
+
+  .dark {
+    --background: 20 14% 12%;
+    --foreground: 20 23% 94%;
+    --card: 20 14% 16%;
+    --card-foreground: 20 23% 94%;
+    --popover: 20 14% 12%;
+    --popover-foreground: 20 23% 94%;
+    --primary: 30 30% 70%;
+    --primary-foreground: 20 14% 12%;
+    --secondary: 20 14% 25%;
+    --secondary-foreground: 20 23% 94%;
+    --muted: 20 14% 20%;
+    --muted-foreground: 20 10% 60%;
+    --accent: 20 14% 25%;
+    --accent-foreground: 20 23% 94%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 20 23% 94%;
+    --border: 20 14% 25%;
+    --input: 20 14% 25%;
+    --ring: 30 30% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-body {
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  .tracking-overline {
+    letter-spacing: 0.25em;
+  }
+
+  .animate-fade-up {
+    animation: fadeUp 0.8s ease-out forwards;
+    opacity: 0;
+  }
+
+  .animate-fade-in-slow {
+    animation: fadeInSlow 1s ease-out forwards;
+    opacity: 0;
+  }
+
+  .delay-100 { animation-delay: 0.1s; }
+  .delay-200 { animation-delay: 0.2s; }
+  .delay-300 { animation-delay: 0.3s; }
+  .delay-400 { animation-delay: 0.4s; }
+  .delay-500 { animation-delay: 0.5s; }
+  .delay-600 { animation-delay: 0.6s; }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInSlow {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
