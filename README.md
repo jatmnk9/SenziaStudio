@@ -1,3 +1,3 @@
-# Welcome to your Lovable project
+# SenziaStudio Web
 
 TODO: Document your project here
